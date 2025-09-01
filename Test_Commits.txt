@@ -1,0 +1,3 @@
+Sample commit line 1
+Sample commit line 2
+RD-7: Add a test line for Jira link https://carrier-innersource.atlassian.net/
